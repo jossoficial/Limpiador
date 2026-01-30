@@ -1,0 +1,2 @@
+# Limpiador
+Acelerar teléfono 
